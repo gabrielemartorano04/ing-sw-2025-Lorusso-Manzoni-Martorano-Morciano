@@ -1,6 +1,6 @@
 # 🚀 Galaxy Trucker — Java Digital Edition (A.Y. 2024-2025)
 
-This project consists of a full-stack, distributed multiplayer Java implementation of the popular board game **Galaxy Trucker** (published by Cranio Creations) for che course of *Software Engineering*. The system features a robust client-server architecture, allowing players to connect via Socket or RMI and interact through either a Command Line Interface (CLI) or a Graphical User Interface (GUI).
+This project consists of a full-stack, distributed multiplayer Java implementation of the popular board game **Galaxy Trucker** (published by Cranio Creations) for the course of *Software Engineering*. The system features a robust client-server architecture, allowing players to connect via Socket or RMI and interact through either a Command Line Interface (CLI) or a Graphical User Interface (GUI).
 
 * **University:** Politecnico di Milano
 * **Professor:** Prof. San Pietro Pierluigi
