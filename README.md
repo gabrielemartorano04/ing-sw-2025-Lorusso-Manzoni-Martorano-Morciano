@@ -1,15 +1,9 @@
 # 🚀 Galaxy Trucker — Java Digital Edition (A.Y. 2024–2025)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-gabrielemartorano04.github.io-d95d16?style=flat-square)](https://gabrielemartorano04.github.io/)
-[![Stack](https://img.shields.io/badge/Stack-Java_%7C_JavaFX_%7C_Socket_%26_RMI-111318?style=flat-square)](#)
-[![Course](https://img.shields.io/badge/Course-Software_Engineering-262a34?style=flat-square)](#)
-[![A.Y.](https://img.shields.io/badge/A.Y.-2024--2025-3f4654?style=flat-square)](#)
-
-> **Course:** Software Engineering — Politecnico di Milano · **Professor:** Prof. San Pietro Pierluigi · **Team:** [Luca Lorusso](https://github.com/Luc4Lo), [Nicola Manzoni](https://github.com/NicolaManzoni), [Gabriele Martorano](https://github.com/gabrielemartorano04), [Francesca Morciano](https://github.com/francescamorciano)
-
 This project consists of a full-stack, distributed multiplayer Java implementation of the popular board game **Galaxy Trucker** (published by Cranio Creations) for the course of *Software Engineering*. The system features a robust client-server architecture, allowing players to connect via Socket or RMI and interact through either a Command Line Interface (CLI) or a Graphical User Interface (GUI).
 
 * **University:** Politecnico di Milano
+* **Course:** Software Engineering
 * **Professor:** Prof. San Pietro Pierluigi
 * **Authors:** [Lorusso Luca](https://github.com/Luc4Lo), [Manzoni Nicola](https://github.com/NicolaManzoni), [Martorano Gabriele](https://github.com/gabrielemartorano04), [Morciano Francesca](https://github.com/francescamorciano)
 
@@ -37,6 +31,14 @@ The project fully implements the core rules of the game alongside advanced netwo
 | **Persistency** (Advanced) | ✅ | Saving and loading game states |
 | Multiple Games | ❌ | Concurrent matches on the same server |
 | Resilience to Disconnections | ❌ | Reconnecting to an ongoing match after a crash |
+
+---
+
+## 🛠️ Tech Stack
+
+* **Language:** Java
+* **Interfaces:** Command Line Interface (CLI) & Graphical User Interface (Java Swing / JavaFX)
+* **Networking:** TCP Sockets & Remote Method Invocation (RMI)
 
 ---
 
@@ -80,11 +82,3 @@ java -jar client-app.jar
 
 ### 4. Play! 🎮
 Once the client starts, you will be prompted on-screen to select your preferred Connection Protocol (Socket or RMI) and User Interface (CLI or GUI). Follow the instructions and enjoy the flight!
-
----
-
-<p align="center">
-  Featured in <a href="https://gabrielemartorano04.github.io/"><strong>Gabriele Martorano's Engineering Portfolio</strong></a> ·
-  <a href="https://www.linkedin.com/in/gabrielemartorano/">LinkedIn</a> ·
-  <a href="https://github.com/gabrielemartorano04">GitHub</a>
-</p>
